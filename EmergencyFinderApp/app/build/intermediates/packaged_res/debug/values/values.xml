@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="emergency_red">#C62828</color>
+    <color name="food_color">#F57C00</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="green">#388E3C</color>
+    <color name="hospital_color">#E53935</color>
+    <color name="petrol_color">#1565C0</color>
+    <color name="pharmacy_color">#6A1B9A</color>
+    <color name="police_color">#283593</color>
+    <color name="primary">#D32F2F</color>
+    <color name="primary_dark">#B71C1C</color>
+    <color name="red">#D32F2F</color>
+    <color name="repair_color">#558B2F</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <string name="app_name">Emergency Finder</string>
+    <style name="Theme.EmergencyFinder" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

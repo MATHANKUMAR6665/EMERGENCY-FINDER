@@ -1,0 +1,216 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.emergency.finder"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature
+11-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:4:5-6:36
+12        android:name="android.hardware.telephony"
+12-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:5:9-50
+13        android:required="false" />
+13-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:6:9-33
+14
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:8:5-67
+15-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:8:22-64
+16    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+16-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:9:5-79
+16-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:9:22-76
+17    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+17-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:10:5-81
+17-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:10:22-78
+18    <uses-permission android:name="android.permission.CALL_PHONE" />
+18-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:11:5-69
+18-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:11:22-66
+19    <!-- Include required permissions for Google Maps API to run. -->
+20    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+20-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:23:5-79
+20-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:23:22-76
+21
+22    <uses-feature
+22-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:26:5-28:35
+23        android:glEsVersion="0x00020000"
+23-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:27:9-41
+24        android:required="true" />
+24-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:28:9-32
+25
+26    <queries>
+26-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:30:5-34:15
+27
+28        <!-- Needs to be explicitly declared on Android R+ -->
+29        <package android:name="com.google.android.apps.maps" />
+29-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:9-64
+29-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:18-61
+30    </queries>
+31
+32    <permission
+32-->[androidx.core:core:1.12.0] /home/mathan/.gradle/caches/8.9/transforms/4427ea441abf7f7d0532b32b467014c1/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+33        android:name="com.emergency.finder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+33-->[androidx.core:core:1.12.0] /home/mathan/.gradle/caches/8.9/transforms/4427ea441abf7f7d0532b32b467014c1/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+34        android:protectionLevel="signature" />
+34-->[androidx.core:core:1.12.0] /home/mathan/.gradle/caches/8.9/transforms/4427ea441abf7f7d0532b32b467014c1/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+35
+36    <uses-permission android:name="com.emergency.finder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+36-->[androidx.core:core:1.12.0] /home/mathan/.gradle/caches/8.9/transforms/4427ea441abf7f7d0532b32b467014c1/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+36-->[androidx.core:core:1.12.0] /home/mathan/.gradle/caches/8.9/transforms/4427ea441abf7f7d0532b32b467014c1/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+37
+38    <application
+38-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:13:5-46:19
+39        android:allowBackup="true"
+39-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:14:9-35
+40        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+40-->[androidx.core:core:1.12.0] /home/mathan/.gradle/caches/8.9/transforms/4427ea441abf7f7d0532b32b467014c1/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+41        android:debuggable="true"
+42        android:extractNativeLibs="false"
+43        android:icon="@drawable/logo"
+43-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:15:9-38
+44        android:label="Emergency Finder"
+44-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:16:9-41
+45        android:roundIcon="@drawable/logo"
+45-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:17:9-43
+46        android:supportsRtl="true"
+46-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:18:9-35
+47        android:testOnly="true"
+48        android:theme="@style/Theme.EmergencyFinder"
+48-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:19:9-53
+49        android:usesCleartextTraffic="true" >
+49-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:20:9-44
+50        <meta-data
+51            android:name="com.google.android.geo.API_KEY"
+51-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:23:13-58
+52            android:value="AIzaSyDM7hT_xoCJgX3j3yCLmMHLcmGE3alGacs" />
+52-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:24:13-44
+53
+54        <activity
+54-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:26:9-34:20
+55            android:name="com.emergency.finder.MainActivity"
+55-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:27:13-41
+56            android:exported="true"
+56-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:28:13-36
+57            android:screenOrientation="portrait" >
+57-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:29:13-49
+58            <intent-filter>
+58-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:30:13-33:29
+59                <action android:name="android.intent.action.MAIN" />
+59-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:31:17-69
+59-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:31:25-66
+60
+61                <category android:name="android.intent.category.LAUNCHER" />
+61-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:32:17-77
+61-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:32:27-74
+62            </intent-filter>
+63        </activity>
+64        <activity
+64-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:36:9-39:52
+65            android:name="com.emergency.finder.ResultsActivity"
+65-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:37:13-44
+66            android:exported="false"
+66-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:38:13-37
+67            android:screenOrientation="portrait" />
+67-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:39:13-49
+68        <activity
+68-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:41:9-44:52
+69            android:name="com.emergency.finder.MapActivity"
+69-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:42:13-40
+70            android:exported="false"
+70-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:43:13-37
+71            android:screenOrientation="portrait" />
+71-->/home/mathan/Desktop/EmergencyFinderApp_CLEAN/EmergencyFinderApp/app/src/main/AndroidManifest.xml:44:13-49
+72
+73        <!-- Needs to be explicitly declared on P+ -->
+74        <uses-library
+74-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:39:9-41:40
+75            android:name="org.apache.http.legacy"
+75-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:40:13-50
+76            android:required="false" />
+76-->[com.google.android.gms:play-services-maps:18.2.0] /home/mathan/.gradle/caches/8.9/transforms/35b34ae4a86a6088e06b0e40fe90959c/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:41:13-37
+77
+78        <activity
+78-->[com.google.android.gms:play-services-base:18.1.0] /home/mathan/.gradle/caches/8.9/transforms/817de72324cb7b06193976f8725af587/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+79            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+79-->[com.google.android.gms:play-services-base:18.1.0] /home/mathan/.gradle/caches/8.9/transforms/817de72324cb7b06193976f8725af587/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+80            android:exported="false"
+80-->[com.google.android.gms:play-services-base:18.1.0] /home/mathan/.gradle/caches/8.9/transforms/817de72324cb7b06193976f8725af587/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+81            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+81-->[com.google.android.gms:play-services-base:18.1.0] /home/mathan/.gradle/caches/8.9/transforms/817de72324cb7b06193976f8725af587/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+82
+83        <meta-data
+83-->[com.google.android.gms:play-services-basement:18.1.0] /home/mathan/.gradle/caches/8.9/transforms/d5a3a9643f3209b219938016a78e2c7c/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+84            android:name="com.google.android.gms.version"
+84-->[com.google.android.gms:play-services-basement:18.1.0] /home/mathan/.gradle/caches/8.9/transforms/d5a3a9643f3209b219938016a78e2c7c/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+85            android:value="@integer/google_play_services_version" />
+85-->[com.google.android.gms:play-services-basement:18.1.0] /home/mathan/.gradle/caches/8.9/transforms/d5a3a9643f3209b219938016a78e2c7c/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+86
+87        <provider
+87-->[androidx.emoji2:emoji2:1.2.0] /home/mathan/.gradle/caches/8.9/transforms/cdc393a6a0ca74c7f7d5e8146c1f4fa4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+88            android:name="androidx.startup.InitializationProvider"
+88-->[androidx.emoji2:emoji2:1.2.0] /home/mathan/.gradle/caches/8.9/transforms/cdc393a6a0ca74c7f7d5e8146c1f4fa4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+89            android:authorities="com.emergency.finder.androidx-startup"
+89-->[androidx.emoji2:emoji2:1.2.0] /home/mathan/.gradle/caches/8.9/transforms/cdc393a6a0ca74c7f7d5e8146c1f4fa4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+90            android:exported="false" >
+90-->[androidx.emoji2:emoji2:1.2.0] /home/mathan/.gradle/caches/8.9/transforms/cdc393a6a0ca74c7f7d5e8146c1f4fa4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+91            <meta-data
+91-->[androidx.emoji2:emoji2:1.2.0] /home/mathan/.gradle/caches/8.9/transforms/cdc393a6a0ca74c7f7d5e8146c1f4fa4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+92-->[androidx.emoji2:emoji2:1.2.0] /home/mathan/.gradle/caches/8.9/transforms/cdc393a6a0ca74c7f7d5e8146c1f4fa4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+93                android:value="androidx.startup" />
+93-->[androidx.emoji2:emoji2:1.2.0] /home/mathan/.gradle/caches/8.9/transforms/cdc393a6a0ca74c7f7d5e8146c1f4fa4/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+94            <meta-data
+94-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/mathan/.gradle/caches/8.9/transforms/7090372f0a949cf2bb454a4558e52fb5/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+95-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/mathan/.gradle/caches/8.9/transforms/7090372f0a949cf2bb454a4558e52fb5/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+96                android:value="androidx.startup" />
+96-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/mathan/.gradle/caches/8.9/transforms/7090372f0a949cf2bb454a4558e52fb5/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+97            <meta-data
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+99                android:value="androidx.startup" />
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+100        </provider>
+101
+102        <receiver
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+103            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+104            android:directBootAware="false"
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+105            android:enabled="true"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+106            android:exported="true"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+107            android:permission="android.permission.DUMP" >
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+108            <intent-filter>
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+109                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+110            </intent-filter>
+111            <intent-filter>
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+112                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+113            </intent-filter>
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+115                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+116            </intent-filter>
+117            <intent-filter>
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+118                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/mathan/.gradle/caches/8.9/transforms/7bb541e89a8ec9179225e79c20f29722/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+119            </intent-filter>
+120        </receiver>
+121    </application>
+122
+123</manifest>

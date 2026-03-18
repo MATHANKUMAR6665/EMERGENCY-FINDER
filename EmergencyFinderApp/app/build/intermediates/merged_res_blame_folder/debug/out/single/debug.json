@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-merged_res-38:/layout_activity_main.xml.flat",
+        "source": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-merged_res-38:/drawable_circle_button_bg.xml.flat",
+        "source": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-main-40:/drawable/circle_button_bg.xml"
+    },
+    {
+        "merged": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-merged_res-38:/layout_item_place.xml.flat",
+        "source": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-main-40:/layout/item_place.xml"
+    },
+    {
+        "merged": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-merged_res-38:/drawable_header_bg.xml.flat",
+        "source": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-main-40:/drawable/header_bg.xml"
+    },
+    {
+        "merged": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-merged_res-38:/layout_activity_results.xml.flat",
+        "source": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-main-40:/layout/activity_results.xml"
+    },
+    {
+        "merged": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-merged_res-38:/layout_activity_map.xml.flat",
+        "source": "/home/mathan/.gradle/daemon/8.9/com.emergency.finder.app-main-40:/layout/activity_map.xml"
+    },
+    {
+        "merged": "com.emergency.finder.app-merged_res-38:/drawable_logo.png.flat",
+        "source": "com.emergency.finder.app-main-40:/drawable/logo.png"
+    }
+]
