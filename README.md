@@ -179,5 +179,10 @@ Create `.gitignore` in root folder:
 /captures
 .externalNativeBuild
 .cxx
-local.properties<img width="417" height="931" alt="Screenshot from 2026-03-18 13-51-57" src="https://github.com/user-attachments/assets/5faea43d-6f45-48c8-bfa5-d457ed6b6e86" />
-<img width="417" height="931" alt="Screenshot from 2026-03-18 13-49-24" src="https://github.com/user-attachments/assets/ad3ebbb4-b15e-4052-9cb3-cf1a98c2d392" />
+
+
+
+<img width="417" height="931" alt="Screenshot from 2026-03-18 13-51-57" src="https://github.com/user-attachments/assets/4784e927-51f8-47c7-9a5d-f02643980142" />
+<img width="417" height="931" alt="Screenshot from 2026-03-18 13-49-24" src="https://github.com/user-attachments/assets/def2705d-5889-4593-b18b-7a0e2aba0366" />
+
+
