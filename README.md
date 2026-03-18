@@ -145,8 +145,9 @@ Existing apps require typing, scrolling, and multiple taps.
 ---
 
 ## 👥 Team
+Cookie Byte
 
-Built at [Hackathon Name] — [Date]
+Built at  Quest Quotient 3.0 — 18/03/2026
 
 ---
 
